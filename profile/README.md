@@ -10,7 +10,7 @@ Start for free in the [app](https://app.scenario.com/login), hand the job to an 
 - 🧠 **Train**: [Custom models](https://www.scenario.com/features/train) · [Model composition](https://www.scenario.com/features/compose-models)
 - ✂️ **Edit**: [Inpaint](https://www.scenario.com/features/retouch-inpaint) · [Remove background](https://www.scenario.com/features/remove-background) · [Upscale](https://www.scenario.com/features/enhance) · [Vectorize](https://www.scenario.com/features/vectorize) · [Pixelate](https://www.scenario.com/features/pixelate)
 - 🔁 **Workflows**: [Workflows](https://www.scenario.com/features/workflows) · [Node Agent](https://www.scenario.com/features/node-agent) · [Genie](https://www.scenario.com/features/Scenario-genie)
-- 🎮 **Plugins**: [Blender](https://github.com/scenario-labs/blender-plugin) · [Godot](https://github.com/scenario-labs/godot-plugin) · [After Effects](https://github.com/scenario-labs/after-effects-plugin)
+- 🎮 **Plugins**: [After Effects](https://github.com/scenario-labs/after-effects-plugin) · [Blender](https://github.com/scenario-labs/blender-plugin) · [Godot](https://github.com/scenario-labs/godot-plugin) · [Maya](https://github.com/scenario-labs/maya-plugin) · [Photoshop](https://github.com/scenario-labs/photoshop-plugin) · [Unity](https://github.com/scenario-labs/unity-plugin) · [Unreal Engine](https://github.com/scenario-labs/unreal-plugin)
 
 [Help center](https://help.scenario.com) · [Discord](https://discord.com/invite/scenario-ai-generated-game-assets-1042738264639012864) · [LinkedIn](https://www.linkedin.com/company/scenario-com/) · [X](https://x.com/scenario_gg) · [We're hiring](https://www.scenario.com/careers)
 
